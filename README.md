@@ -18,20 +18,20 @@
 ## Практические работы
 <table border="1" cellpadding="6" cellspacing="0">
   <tr><td>1</td><td>Практическая работа №1</td><td><a href="practic/pr1 (1).pdf">открыть</a></td></tr>
-  <tr><td>1</td><td>Практическая работа №2</td><td><a href="pr/Pr2.pdf">открыть</a></td></tr>
-  <tr><td>1</td><td>Практическая работа №3</td><td><a href="pr/Pr3.pdf">открыть</a></td></tr
-  <tr><td>1</td><td>Практическая работа №4</td><td><a href="pr/Pr4.pdf">открыть</a></td></tr
-  <tr><td>1</td><td>Практическая работа №5</td><td><a href="pr/Pr5 (4).pdf">открыть</a></td></tr
-  <tr><td>1</td><td>Практическая работа №6</td><td><a href="pr/Pr6 (3).pdf">открыть</a></td></tr
- <tr><td>1</td><td>Практическая работа №7</td><td><a href="pr/Pr7 (2).pdf">открыть</a></td></tr
-  <tr><td>1</td><td>Практическая работа №8</td><td><a href="pr/Pr8 (3).pdf">открыть</a></td></tr
-  <tr><td>1</td><td>Практическая работа №9</td><td><a href="pr/Pr9 (1).pdf">открыть</a></td></tr
-  <tr><td>1</td><td>Практическая работа №10</td><td><a href="pr/Pr10 (1).pdf">открыть</a></td></tr    
-  <tr><td>1</td><td>Практическая работа №11</td><td><a href="pr/Pr11.pdf">открыть</a></td></tr
-  <tr><td>1</td><td>Практическая работа №12</td><td><a href="pr/Pr12.pdf">открыть</a></td></tr
-  <tr><td>1</td><td>Практическая работа №13</td><td><a href="pr/Pr13.pdf">открыть</a></td></tr                                  <tr><td>1</td><td>Практическая работа №14</td><td><a href="pr/Pr14.pdf">открыть</a></td></tr                             
-  <tr><td>1</td><td>Практическая работа №15</td><td><a href="pr/Pr15.pdf">открыть</a></td></tr          
-  <tr><td>1</td><td>Практическая работа №16</td><td><a href="pr/Pr16.pdf">открыть</a></td></tr                                                                                           
+  <tr><td>1</td><td>Практическая работа №3-4</td><td><a href="practic/pr3.pdf">открыть</a></td></tr>
+  <tr><td>1</td><td>Практическая работа №5</td><td><a href="practic/pr5.pdf">открыть</a></td></tr
+  <tr><td>1</td><td>Практическая работа №6</td><td><a href="practic/pr6.pdf">открыть</a></td></tr
+  <tr><td>1</td><td>Практическая работа №7</td><td><a href="pr/Pr5 (4).pdf">открыть</a></td></tr
+  <tr><td>1</td><td>Практическая работа №8</td><td><a href="pr/Pr6 (3).pdf">открыть</a></td></tr
+ <tr><td>1</td><td>Практическая работа №9</td><td><a href="pr/Pr7 (2).pdf">открыть</a></td></tr
+  <tr><td>1</td><td>Практическая работа №10</td><td><a href="pr/Pr8 (3).pdf">открыть</a></td></tr
+  <tr><td>1</td><td>Практическая работа №11</td><td><a href="pr/Pr9 (1).pdf">открыть</a></td></tr
+  <tr><td>1</td><td>Практическая работа №12</td><td><a href="pr/Pr10 (1).pdf">открыть</a></td></tr    
+  <tr><td>1</td><td>Практическая работа №13</td><td><a href="pr/Pr11.pdf">открыть</a></td></tr
+  <tr><td>1</td><td>Практическая работа №14</td><td><a href="pr/Pr12.pdf">открыть</a></td></tr
+  <tr><td>1</td><td>Практическая работа №15</td><td><a href="pr/Pr13.pdf">открыть</a></td></tr                                  <tr><td>1</td><td>Практическая работа №16</td><td><a href="pr/Pr14.pdf">открыть</a></td></tr                             
+  <tr><td>1</td><td>Практическая работа №17</td><td><a href="pr/Pr15.pdf">открыть</a></td></tr          
+  <tr><td>1</td><td>Практическая работа №18</td><td><a href="pr/Pr16.pdf">открыть</a></td></tr                                                                                           
 </table>
 ## Лабораторные работы
 <table border="1" cellpadding="6" cellspacing="0">
