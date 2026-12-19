@@ -35,9 +35,9 @@
 </table>
 ## Лабораторные работы
 <table border="1" cellpadding="6" cellspacing="0">
-  <tr><td>1</td><td>Лаба №1</td><td><a href="labs/labb1.pdf">открыть</a></td></tr>
-  <tr><td>2</td><td>Лаба №2</td><td><a href="labs/labs2.pdf">открыть</a></td></tr>
-  <tr><td>2</td><td>Лаба №3</td><td><a href="labs/labs3.pdf">открыть</a></td></tr>
+  <tr><td>1</td><td>Лаба №1</td><td><a href="labs/Lb1 (1).pdf">открыть</a></td></tr>
+  <tr><td>2</td><td>Лаба №2</td><td><a href="labs/Lb2.pdf">открыть</a></td></tr>
+  <tr><td>2</td><td>Лаба №3</td><td><a href="labs/Lb3 (2).pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Лаба №5</td><td><a href="labs/labs5 (3).pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Лаба №6</td><td><a href="labs/labs6.pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Лаба №7</td><td><a href="labs/labs7.pdf">открыть</a></td></tr>
