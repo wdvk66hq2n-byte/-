@@ -26,7 +26,7 @@
  <tr><td>1</td><td>Практическая работа №9</td><td><a href="practic/pr9.pdf">открыть</a></td></tr
   <tr><td>1</td><td>Практическая работа №10</td><td><a href="practic/pr10.png">открыть</a></td></tr
   <tr><td>1</td><td>Практическая работа №11</td><td><a href="practic/pr11.png">открыть</a></td></tr
-  <tr><td>1</td><td>Практическая работа №12</td><td><a href="pr/Pr10 (1).pdf">открыть</a></td></tr    
+  <tr><td>1</td><td>Практическая работа №12</td><td><a href="practic/pr12 (1).pdf">открыть</a></td></tr    
   <tr><td>1</td><td>Практическая работа №13</td><td><a href="pr/Pr11.pdf">открыть</a></td></tr
   <tr><td>1</td><td>Практическая работа №14</td><td><a href="pr/Pr12.pdf">открыть</a></td></tr
   <tr><td>1</td><td>Практическая работа №15</td><td><a href="pr/Pr13.pdf">открыть</a></td></tr                                  <tr><td>1</td><td>Практическая работа №16</td><td><a href="pr/Pr14.pdf">открыть</a></td></tr                             
