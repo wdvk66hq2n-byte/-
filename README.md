@@ -28,17 +28,17 @@
   <tr><td>1</td><td>Практическая работа №11</td><td><a href="practic/pr11.png">открыть</a></td></tr
   <tr><td>1</td><td>Практическая работа №12</td><td><a href="practic/pr12 (1).pdf">открыть</a></td></tr    
   <tr><td>1</td><td>Практическая работа №13</td><td><a href="practic/pr13.pdf">открыть</a></td></tr
-  <tr><td>1</td><td>Практическая работа №14</td><td><a href="pr/Pr12.pdf">открыть</a></td></tr
+  <tr><td>1</td><td>Практическая работа №14</td><td><a href="practic/pr14.pdf">открыть</a></td></tr
   <tr><td>1</td><td>Практическая работа №15</td><td><a href="practic/pr15 (2).pdf">открыть</a></td></tr  
-  <tr><td>1</td><td>Практическая работа №16</td><td><a href="pr/Pr15.pdf">открыть</a></td></tr          
-  <tr><td>1</td><td>Практическая работа №19</td><td><a href="pr/Pr16.pdf">открыть</a></td></tr                                                                                           
+  <tr><td>1</td><td>Практическая работа №16</td><td><a href="practic/pr16.pdf">открыть</a></td></tr          
+  <tr><td>1</td><td>Практическая работа №19</td><td><a href="">открыть</a></td></tr                                                                                           
 </table>
 ## Лабораторные работы
 <table border="1" cellpadding="6" cellspacing="0">
   <tr><td>1</td><td>Лаба №1</td><td><a href="labs/Lb1 (1).pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Лаба №2</td><td><a href="labs/Lb2.pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Лаба №3</td><td><a href="labs/Lb3 (2).pdf">открыть</a></td></tr>
-  <tr><td>2</td><td>Лаба №5</td><td><a href="labs/labs5 (3).pdf">открыть</a></td></tr>
-  <tr><td>2</td><td>Лаба №6</td><td><a href="labs/labs6.pdf">открыть</a></td></tr>
-  <tr><td>2</td><td>Лаба №7</td><td><a href="labs/labs7.pdf">открыть</a></td></tr>
+  <tr><td>2</td><td>Лаба №5</td><td><a href="labs/Lb5.pdf">открыть</a></td></tr>
+  <tr><td>2</td><td>Лаба №6</td><td><a href="labs/Lb6.pdf">открыть</a></td></tr>
+  <tr><td>2</td><td>Лаба №7</td><td><a href="labs/Lb7.pdf">открыть</a></td></tr>
 </table>
