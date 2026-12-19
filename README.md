@@ -29,9 +29,9 @@
   <tr><td>1</td><td>Практическая работа №12</td><td><a href="practic/pr12 (1).pdf">открыть</a></td></tr    
   <tr><td>1</td><td>Практическая работа №13</td><td><a href="practic/pr13.pdf">открыть</a></td></tr
   <tr><td>1</td><td>Практическая работа №14</td><td><a href="pr/Pr12.pdf">открыть</a></td></tr
-  <tr><td>1</td><td>Практическая работа №15</td><td><a href="pr/Pr13.pdf">открыть</a></td></tr                                  <tr><td>1</td><td>Практическая работа №16</td><td><a href="pr/Pr14.pdf">открыть</a></td></tr                             
-  <tr><td>1</td><td>Практическая работа №17</td><td><a href="pr/Pr15.pdf">открыть</a></td></tr          
-  <tr><td>1</td><td>Практическая работа №18</td><td><a href="pr/Pr16.pdf">открыть</a></td></tr                                                                                           
+  <tr><td>1</td><td>Практическая работа №15</td><td><a href="practic/pr1 (2).pdf">открыть</a></td></tr                                  <tr><td>1</td><td>Практическая работа №16</td><td><a href="pr/Pr14.pdf">открыть</a></td></tr                             
+  <tr><td>1</td><td>Практическая работа №16</td><td><a href="pr/Pr15.pdf">открыть</a></td></tr          
+  <tr><td>1</td><td>Практическая работа №19</td><td><a href="pr/Pr16.pdf">открыть</a></td></tr                                                                                           
 </table>
 ## Лабораторные работы
 <table border="1" cellpadding="6" cellspacing="0">
