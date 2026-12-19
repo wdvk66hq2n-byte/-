@@ -1,12 +1,12 @@
 # Оптимизация веб-приложений
-**Петрова Алина**  
+**Конькова Ева**  
 **Группа:** 1023
 
 ## Учебная практика
 
 <table border="1" cellpadding="6" cellspacing="0">
   <tr><th>№</th><th>Работа</th><th>Ссылка</th></tr>
-  <tr><td>1</td><td>Практическая работа №1</td><td><a href="УП/pr1 (1).docx">открыть</a></td></tr>
+  <tr><td>1</td><td>Практическая работа №1</td><td><a href="учебная практика/pr1 (1).docx">открыть</a></td></tr>
   <tr><td>2</td><td>Практическая работа №2</td><td><a href="УП/pr2-kontekstnaya-reklama.docx">открыть</a></td></tr>
   <tr><td>3</td><td>Практическая работа №3</td><td><a href="УП/pr3.pdf">открыть</a></td></tr>
   <tr><td>3</td><td>Практическая работа №4</td><td><a href="УП/pr4-smm (1).pdf">открыть</a></td></tr>
