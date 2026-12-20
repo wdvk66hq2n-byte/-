@@ -31,7 +31,7 @@
   <tr><td>11</td><td>Практическая работа №13</td><td><a href="practic/pr13.pdf">открыть</a></td></tr
   <tr><td>12</td><td>Практическая работа №14</td><td><a href="practic/pr14 (2).pdf">открыть</a></td></tr
   <tr><td>13</td><td>Практическая работа №15</td><td><a href="practic/pr15 (2).pdf">открыть</a></td></tr  
-  <tr><td>14</td><td>Практическая работа №16</td><td><a href="practic/pr16.pdf">открыть</a></td></tr          
+  <tr><td>14</td><td>Практическая работа №16</td><td><a href="practic/pr16 (1).pdf">открыть</a></td></tr          
   <tr><td>15</td><td>Практическая работа №19</td><td><a href="">открыть</a></td></tr             </table>
 
 
