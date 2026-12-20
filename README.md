@@ -33,7 +33,7 @@
   <tr><td>1</td><td>Практическая работа №16</td><td><a href="practic/pr16.pdf">открыть</a></td></tr          
   <tr><td>1</td><td>Практическая работа №19</td><td><a href="">открыть</a></td></tr             </table>
 
-## Лабораторные работы
+
 <table border="1" cellpadding="6" cellspacing="0">
   <tr><td>1</td><td>Лаба №1</td><td><a href="labs/Lb1 (1).pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Лаба №2</td><td><a href="labs/Lb2.pdf">открыть</a></td></tr>
