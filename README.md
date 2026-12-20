@@ -40,7 +40,8 @@
   <tr><td>1</td><td>Лаба №1</td><td><a href="labs/Lb1 (1).pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Лаба №2</td><td><a href="labs/Lb2.pdf">открыть</a></td></tr>
   <tr><td>3</td><td>Лаба №3</td><td><a href="labs/Lb3 (2).pdf">открыть</a></td></tr>
-  <tr><td>4</td><td>Лаба №5</td><td><a href="labs/Lb5.pdf">открыть</a></td></tr>
-  <tr><td>5</td><td>Лаба №6</td><td><a href="labs/Lb6.pdf">открыть</a></td></tr>
-  <tr><td>6</td><td>Лаба №7</td><td><a href="labs/Lb7.pdf">открыть</a></td></tr>
+  <tr><td>4</td><td>Лаба №4</td><td><a href="labs/Lb4.pdf">открыть</a></td></tr>
+  <tr><td>5</td><td>Лаба №5</td><td><a href="labs/Lb5.pdf">открыть</a></td></tr>
+  <tr><td>6</td><td>Лаба №6</td><td><a href="labs/Lb6.pdf">открыть</a></td></tr>
+  <tr><td>7</td><td>Лаба №7</td><td><a href="labs/Lb7.pdf">открыть</a></td></tr>
 </table>
